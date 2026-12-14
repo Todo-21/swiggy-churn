@@ -1,0 +1,23 @@
+# Raw data (large CSVs, not tracked)
+Data/
+data/
+
+# Secrets
+.env
+.env.*
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Large model checkpoints
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+
+# Power BI file (LFS pointer only in this copy)
+*.pbix
+.gitattributes
